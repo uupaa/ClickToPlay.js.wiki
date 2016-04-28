@@ -1,4 +1,4 @@
-ClickToPlay.js は [autoplay の機能制限](#auto-play-restricted)を回避するためのライブラリです。
+ClickToPlay.js は [`<video>`, `<audio>`, WebAudio の autoplay に関する機能制限](#auto-play-restricted)を回避するためのライブラリです。
 
 ```js
 // 指定した個数分の <video>, <audio>, AudioContext の初期化終了で readyCallback をコールバックします
