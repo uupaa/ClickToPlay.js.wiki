@@ -17,7 +17,7 @@ If you want [publish to global namespace](https://github.com/uupaa/WebModule/wik
 
 ## new ClickToPlay
 
-new ClickToPlay(**order**:Object, **readyCallback**:Function, **target**:Node|MouseEvent|TouchEvent = document.body):void は初期化を行い `<video>`, `<audio>`, WebAudioContext が利用可能な状態になるとコールバックします。
+new ClickToPlay(**order**:Object, **readyCallback**:Function, **target**:Node|MouseEvent|TouchEvent = document.body):void は初期化を行い `<video>`, `<audio>`, AudioContext が利用可能な状態になるとコールバックします。
 
 - **order**
     - **order** には、事前に生成し制限を解除した状態でストックしておくリソースの個数を `{ video: UINT8, audio: UINT8, sound: UINT8 }` の形で指定します
@@ -73,6 +73,8 @@ var clickToPlay = new ClickToPlay({ video: 0, audio: 0, sound: 1 }, function(vid
     console.log(clickToPlay.ready) // -> true
 
 }, document.body);
+
+console.log(clickToPlay.ready) // -> false
 ```
 
 ## ClickToPlay.prototype.video
