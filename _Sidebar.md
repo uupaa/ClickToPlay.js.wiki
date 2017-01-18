@@ -1,3 +1,3 @@
-[Spec](./Home)
+[Overview](./Home)
 
 - [API Spec](./ClickToPlay)
